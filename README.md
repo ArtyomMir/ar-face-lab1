@@ -1,6 +1,6 @@
 # AR-фильтры для лица · Лабораторная №1 ЮФУ
 
-[Открыть на телефоне](https://ar-face-lab1-qualium.beamingmango9.chatgpt.site/) · [Противогаз](https://ar-face-lab1-qualium.beamingmango9.chatgpt.site/gas-mask/) · [Карнавальная маска](https://ar-face-lab1-qualium.beamingmango9.chatgpt.site/party-mask/)
+[Открыть на телефоне](https://artyommir.github.io/ar-face-lab1/) · [Противогаз](https://artyommir.github.io/ar-face-lab1/gas-mask/) · [Карнавальная маска](https://artyommir.github.io/ar-face-lab1/party-mask/)
 
 Проект по [условию лабораторной](https://edu-mmcs.sfedu.ru/mod/assign/view.php?id=24799) для варианта Unity + WebAR. Выберите эффект, разрешите браузеру доступ к камере и посмотрите в неё. При движении головы маска следует за лицом. Если уйти из кадра, она исчезает.
 
@@ -32,7 +32,7 @@ $unity = 'C:\Program Files\Unity\Hub\Editor\6000.4.11f1\Editor\Unity.exe'
 & $unity -batchmode -nographics -quit -buildTarget WebGL -projectPath "$PWD" -executeMethod FaceTrackingBuild.BuildMasks -logFile "$PWD\build.log" | Out-Host
 ```
 
-Результат появится в `Builds/gas-mask/` и `Builds/party-mask/`. Разместите обе папки на HTTPS-сервере. Для сборки исходного примера используйте метод `FaceTrackingBuild.BuildSample`.
+Результат появится в `Builds/gas-mask/` и `Builds/party-mask/`. Готовые сборки и меню опубликованы через GitHub Pages из ветки [gh-pages](https://github.com/ArtyomMir/ar-face-lab1/tree/gh-pages). Для сборки исходного примера используйте метод `FaceTrackingBuild.BuildSample`.
 
 ## Материалы
 
