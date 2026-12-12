@@ -25,8 +25,7 @@ public static class FaceTrackingBuild
         if (!AssetDatabase.IsValidFolder(MaskScenesFolder))
             AssetDatabase.CreateFolder("Assets", "Lab1");
 
-        // Eye positions within each source PNG, measured as fractions of its size.
-        Build(CreateMaskScene("gas-mask", 0.267f, 0.538f), "gas-mask");
+        // Eye positions within the PNG, measured as fractions of its size.
         Build(CreateMaskScene("party-mask", 0.31f, 0.46f), "party-mask");
     }
 

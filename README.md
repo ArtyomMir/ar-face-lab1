@@ -1,10 +1,10 @@
-# AR-фильтры для лица · Лабораторная №1 ЮФУ
+# Карнавальная маска · Лабораторная №1 ЮФУ
 
-[Открыть на телефоне](https://artyommir.github.io/ar-face-lab1/) · [Противогаз](https://artyommir.github.io/ar-face-lab1/gas-mask/) · [Карнавальная маска](https://artyommir.github.io/ar-face-lab1/party-mask/)
+[Открыть карнавальную маску на телефоне](https://artyommir.github.io/ar-face-lab1/)
 
-Проект по [условию лабораторной](https://edu-mmcs.sfedu.ru/mod/assign/view.php?id=24799) для варианта Unity + WebAR. Выберите эффект, разрешите браузеру доступ к камере и посмотрите в неё. При движении головы маска следует за лицом. Если уйти из кадра, она исчезает.
+Проект по [условию лабораторной](https://edu-mmcs.sfedu.ru/mod/assign/view.php?id=24799) для варианта Unity + WebAR. Разрешите браузеру доступ к камере и посмотрите в неё. При движении головы маска следует за лицом. Если уйти из кадра, она исчезает.
 
-В основе обеих сцен в `Assets/Lab1` лежит пример Face Tracking от Qualium Systems. В каждой сцене спрайт закреплён на FaceMesh и выровнен по центрам глаз. Скрипт [FaceTrackingBuild.cs](Assets/Editor/FaceTrackingBuild.cs) создаёт отсутствующие сцены и собирает каждую отдельно.
+В основе сцены `Assets/Lab1/party-mask.unity` лежит пример Face Tracking от Qualium Systems. Спрайт закреплён на FaceMesh и выровнен по центрам глаз. Скрипт [FaceTrackingBuild.cs](Assets/Editor/FaceTrackingBuild.cs) собирает сцену в WebGL.
 
 ## Подготовка после клонирования
 
@@ -32,10 +32,9 @@ $unity = 'C:\Program Files\Unity\Hub\Editor\6000.4.11f1\Editor\Unity.exe'
 & $unity -batchmode -nographics -quit -buildTarget WebGL -projectPath "$PWD" -executeMethod FaceTrackingBuild.BuildMasks -logFile "$PWD\build.log" | Out-Host
 ```
 
-Результат появится в `Builds/gas-mask/` и `Builds/party-mask/`. Готовые сборки и меню опубликованы через GitHub Pages из ветки [gh-pages](https://github.com/ArtyomMir/ar-face-lab1/tree/gh-pages). Для сборки исходного примера используйте метод `FaceTrackingBuild.BuildSample`.
+Результат появится в `Builds/party-mask/`. Готовый сайт опубликован через GitHub Pages из ветки [gh-pages](https://github.com/ArtyomMir/ar-face-lab1/tree/gh-pages). Для сборки исходного примера используйте метод `FaceTrackingBuild.BuildSample`.
 
 ## Материалы
 
 - [Документация Qualium Face Recognition](https://qualium-systems-ltd.github.io/WebXR-for-WebGL-Documentation/#face-recognition)
-- [Horror gas mask от liftarn](https://openclipart.org/detail/349040/horror-gas-mask) — основа изображения противогаза. Для фильтра рисунок адаптирован в ImageGen, маска развёрнута анфас.
 - [Карнавальная маска](https://openclipart.org/detail/126517/party-mask)
