@@ -1,0 +1,32 @@
+/Library/
+/Logs/
+/build.log
+/Temp/
+/UserSettings/
+/obj/
+/Builds/
+/Sites/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.unitypackage
+*.pem
+*.pfx
+*.key
+.env*
+
+# Imported from Unity Asset Store
+/Assets/Qualium-Systems/
+/Assets/Qualium-Systems.meta
+/Assets/WebGLTemplates/
+/Assets/WebGLTemplates.meta
+/WebXRPlugin/
+
+# Local starter files and previous effect
+/AGENTS.md
+/PROMPT.md
+/gas-mask-source.png
+/Assets/Lab1/sunglasses.unity*
+/Assets/MaskImages/sunglasses.png*
